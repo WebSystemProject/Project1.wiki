@@ -19,3 +19,5 @@ Tutorial of the App (Youtube Video):
 GitHub URL: 
 
 Status: 
+
+- [Proposal](https://github.com/WebSystemProject/Project1/wiki/Proposal)
